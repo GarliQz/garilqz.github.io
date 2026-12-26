@@ -48,5 +48,15 @@
     "title": "little birth",
     "finishedDate": "2026-10-31",
     "imgPath": "/assets/books/little-birth.webp"
+  },
+  {
+    "title": "เรื่องเล่าของโม เล่ม1",
+    "finishedDate": "2026-11-21",
+    "imgPath": "/assets/books/เรองเลาของโม-เลม1.webp"
+  },
+  {
+    "title": "still human ยังคงเป็นมนุษย์",
+    "finishedDate": "2026-12-12",
+    "imgPath": "/assets/books/still-human-ยงคงเปนมนษย.webp"
   }
 ]

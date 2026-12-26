@@ -1,5 +1,15 @@
 [
   {
+    "title": "still human ยังคงเป็นมนุษย์",
+    "finishedDate": "2026-12-12",
+    "imgPath": "/assets/books/still-human-ยงคงเปนมนษย.webp"
+  },
+  {
+    "title": "เรื่องเล่าของโม เล่ม1",
+    "finishedDate": "2026-11-21",
+    "imgPath": "/assets/books/เรองเลาของโม-เลม1.webp"
+  },
+  {
     "title": "little birth",
     "finishedDate": "2026-10-31",
     "imgPath": "/assets/books/little-birth.webp"
@@ -38,15 +48,5 @@
     "title": "someone only I know",
     "finishedDate": "2026-04-15",
     "imgPath": "/assets/books/2026-04-15-someone-only-i-know.webp"
-  },
-  {
-    "title": "เพียงชายคนนี้ (ยังคง) เป็นอาจารย์พิเศษ",
-    "finishedDate": "2026-03-28",
-    "imgPath": "/assets/books/2026-03-28-เพยงชายคนน-ยงคง-เปนอาจารยพเศษ.webp"
-  },
-  {
-    "title": "บ้านวิกลคนประหลาด",
-    "finishedDate": "2025-11-23",
-    "imgPath": "/assets/books/2025-11-23-บานวกลคนประหลาด.webp"
   }
 ]

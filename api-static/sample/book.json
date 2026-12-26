@@ -1,5 +1,10 @@
 [
   {
+    "title": "หัวแตงโมง 6 forever home",
+    "finishedDate": "2026-10-26",
+    "imgPath": "/assets/books/หวแตงโมง-6-forever-home.webp"
+  },
+  {
     "title": "Pots class วิชาเซรามิกสร้างฉัน",
     "finishedDate": "2026-09-06",
     "imgPath": "/assets/books/pots-class-วชาเซรามกสรางฉน.webp"
@@ -43,10 +48,5 @@
     "title": "MERIT O CRAZY",
     "finishedDate": "2025-11-09",
     "imgPath": "/assets/books/2025-11-09-merit-o-crazy.webp"
-  },
-  {
-    "title": "BRAND APPÉTIT ธุรกิจใกล้ครัว",
-    "finishedDate": "2025-10-18",
-    "imgPath": "/assets/books/2025-10-18-brand-appetit-ธรกจใกลครว.webp"
   }
 ]

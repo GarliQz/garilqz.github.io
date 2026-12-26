@@ -1,5 +1,45 @@
 [
   {
+    "title": "เรื่องเล่าของโม เล่ม2",
+    "finishedDate": "2026-12-13",
+    "imgPath": "/assets/books/เรองเลาของโม-เลม2.webp"
+  },
+  {
+    "title": "still human ยังคงเป็นมนุษย์",
+    "finishedDate": "2026-12-12",
+    "imgPath": "/assets/books/still-human-ยงคงเปนมนษย.webp"
+  },
+  {
+    "title": "เรื่องเล่าของโม เล่ม1",
+    "finishedDate": "2026-11-21",
+    "imgPath": "/assets/books/เรองเลาของโม-เลม1.webp"
+  },
+  {
+    "title": "little birth",
+    "finishedDate": "2026-10-31",
+    "imgPath": "/assets/books/little-birth.webp"
+  },
+  {
+    "title": "หัวแตงโมง 6 forever home",
+    "finishedDate": "2026-10-26",
+    "imgPath": "/assets/books/หวแตงโมง-6-forever-home.webp"
+  },
+  {
+    "title": "Pots class วิชาเซรามิกสร้างฉัน",
+    "finishedDate": "2026-09-06",
+    "imgPath": "/assets/books/pots-class-วชาเซรามกสรางฉน.webp"
+  },
+  {
+    "title": "Last Conversations บทสนทนาสุดท้าย",
+    "finishedDate": "2026-08-22",
+    "imgPath": "/assets/books/last-conversations-บทสนทนาสดทาย.webp"
+  },
+  {
+    "title": "4600 AND MORE... ระยะต่าง ระหว่างกัน",
+    "finishedDate": "2026-08-09",
+    "imgPath": "/assets/books/4600-and-more-ระยะตาง-ระหวางกน.webp"
+  },
+  {
     "title": "you only live once โฮสเทลไม่ใช่สถานที่ แต่คือผู้คน",
     "finishedDate": "2026-07-04",
     "imgPath": "/assets/books/you-only-live-once-โฮสเทลไมใชสถานท-แตคอผคน.webp"
@@ -8,45 +48,5 @@
     "title": "PROJECT HAIL MARY",
     "finishedDate": "2026-06-09",
     "imgPath": "/assets/books/2026-04-18-project-hail-mary.webp"
-  },
-  {
-    "title": "someone only I know",
-    "finishedDate": "2026-04-15",
-    "imgPath": "/assets/books/2026-04-15-someone-only-i-know.webp"
-  },
-  {
-    "title": "เพียงชายคนนี้ (ยังคง) เป็นอาจารย์พิเศษ",
-    "finishedDate": "2026-03-28",
-    "imgPath": "/assets/books/2026-03-28-เพยงชายคนน-ยงคง-เปนอาจารยพเศษ.webp"
-  },
-  {
-    "title": "บ้านวิกลคนประหลาด",
-    "finishedDate": "2025-11-23",
-    "imgPath": "/assets/books/2025-11-23-บานวกลคนประหลาด.webp"
-  },
-  {
-    "title": "MERIT O CRAZY",
-    "finishedDate": "2025-11-09",
-    "imgPath": "/assets/books/2025-11-09-merit-o-crazy.webp"
-  },
-  {
-    "title": "BRAND APPÉTIT ธุรกิจใกล้ครัว",
-    "finishedDate": "2025-10-18",
-    "imgPath": "/assets/books/2025-10-18-brand-appetit-ธรกจใกลครว.webp"
-  },
-  {
-    "title": "โลกจิต",
-    "finishedDate": "2025-08-31",
-    "imgPath": "/assets/books/2025-08-31-โลกจต.webp"
-  },
-  {
-    "title": "วิชาคนตัวเล็ก",
-    "finishedDate": "2025-05-19",
-    "imgPath": "/assets/books/2025-05-19-วชาคนตวเลก.webp"
-  },
-  {
-    "title": "สถาปัตยกรรมคณะเรี่ยราด",
-    "finishedDate": "2024-09-07",
-    "imgPath": "/assets/books/2024-09-07-สถาปตยกรรมคณะเรยราด.webp"
   }
 ]

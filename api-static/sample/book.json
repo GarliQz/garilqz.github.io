@@ -1,5 +1,10 @@
 [
   {
+    "title": "เรื่องเล่าของโม เล่ม2",
+    "finishedDate": "2026-12-13",
+    "imgPath": "/assets/books/เรองเลาของโม-เลม2.webp"
+  },
+  {
     "title": "still human ยังคงเป็นมนุษย์",
     "finishedDate": "2026-12-12",
     "imgPath": "/assets/books/still-human-ยงคงเปนมนษย.webp"
@@ -43,10 +48,5 @@
     "title": "PROJECT HAIL MARY",
     "finishedDate": "2026-06-09",
     "imgPath": "/assets/books/2026-04-18-project-hail-mary.webp"
-  },
-  {
-    "title": "someone only I know",
-    "finishedDate": "2026-04-15",
-    "imgPath": "/assets/books/2026-04-15-someone-only-i-know.webp"
   }
 ]

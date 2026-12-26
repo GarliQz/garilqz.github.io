@@ -1,5 +1,10 @@
 [
   {
+    "title": "little birth",
+    "finishedDate": "2026-10-31",
+    "imgPath": "/assets/books/little-birth.webp"
+  },
+  {
     "title": "หัวแตงโมง 6 forever home",
     "finishedDate": "2026-10-26",
     "imgPath": "/assets/books/หวแตงโมง-6-forever-home.webp"
@@ -43,10 +48,5 @@
     "title": "บ้านวิกลคนประหลาด",
     "finishedDate": "2025-11-23",
     "imgPath": "/assets/books/2025-11-23-บานวกลคนประหลาด.webp"
-  },
-  {
-    "title": "MERIT O CRAZY",
-    "finishedDate": "2025-11-09",
-    "imgPath": "/assets/books/2025-11-09-merit-o-crazy.webp"
   }
 ]

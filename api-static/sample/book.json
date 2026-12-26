@@ -1,5 +1,10 @@
 [
   {
+    "title": "Pots class วิชาเซรามิกสร้างฉัน",
+    "finishedDate": "2026-09-06",
+    "imgPath": "/assets/books/pots-class-วชาเซรามกสรางฉน.webp"
+  },
+  {
     "title": "Last Conversations บทสนทนาสุดท้าย",
     "finishedDate": "2026-08-22",
     "imgPath": "/assets/books/last-conversations-บทสนทนาสดทาย.webp"
@@ -43,10 +48,5 @@
     "title": "BRAND APPÉTIT ธุรกิจใกล้ครัว",
     "finishedDate": "2025-10-18",
     "imgPath": "/assets/books/2025-10-18-brand-appetit-ธรกจใกลครว.webp"
-  },
-  {
-    "title": "โลกจิต",
-    "finishedDate": "2025-08-31",
-    "imgPath": "/assets/books/2025-08-31-โลกจต.webp"
   }
 ]
